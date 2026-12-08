@@ -1,0 +1,3 @@
+query=hostlist
+host_name=host1
+format=json

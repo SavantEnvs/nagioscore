@@ -1,0 +1,8 @@
+project: savantenvs/nagioscore
+target: nagios_verify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nagios_verify/testsuite
+cmds:
+  - cmd: /mayhem/base/nagios -v @@
+    timeout: 10

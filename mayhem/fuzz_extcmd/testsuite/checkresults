@@ -1,0 +1,4 @@
+host1;1;DOWN - host unreachable|rta=0.0ms;;;0
+host1;svc;2;CRITICAL - output\nlong output|perf=1;2;3;4;5
+host1;svc;2;1;1;nagiosadmin;ack
+host1;svc

@@ -1,0 +1,19 @@
+### Active Check Result File ###
+file_time=1796690000
+
+### Nagios Service Check Result ###
+# Time: Tue Dec  8 00:00:00 2026
+host_name=host1
+service_description=svc
+check_type=0
+check_options=0
+scheduled_check=1
+reschedule_check=1
+latency=0.104000
+start_time=1796690000.104219
+finish_time=1796690000.212345
+early_timeout=0
+exited_ok=1
+return_code=2
+output=CRITICAL - Socket timeout\nsecond line\\n|time=10.0s;5;8;0;10 size=1B
+

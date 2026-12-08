@@ -1,0 +1,1 @@
+query=alertcount&objecttypes=host+service&statetypes=hard&hoststates=down&starttime=1242300000&endtime=1242400000

@@ -1,0 +1,23 @@
+### Active Check Result File ###
+file_time=1796690000
+
+### Nagios Host Check Result ###
+host_name=host2
+check_type=1
+check_options=0
+scheduled_check=0
+reschedule_check=0
+latency=0.0
+start_time=1796690000.0
+finish_time=1796690001.5
+early_timeout=0
+exited_ok=1
+return_code=1
+output=DOWN - host unreachable|rta=0.000ms;3000.000;5000.000;0; pl=100%;80;100;;
+
+### Nagios Service Check Result ###
+host_name=host3
+service_description=svc2
+check_type=1
+return_code=0
+output=OK

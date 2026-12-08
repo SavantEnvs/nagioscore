@@ -1,0 +1,1 @@
+/bin/echo 'single quoted' "double \"quoted\"" back\ slash

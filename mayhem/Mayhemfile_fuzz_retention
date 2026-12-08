@@ -1,0 +1,8 @@
+project: savantenvs/nagioscore
+target: fuzz_retention
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_retention/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_retention @@
+    timeout: 10

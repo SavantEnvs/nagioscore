@@ -1,0 +1,7 @@
+host1;_MYVAR;value
+host2;3.5
+"host1;24x7
+%host1;4095
+)host1;svc;check_me!a!b
+1host4;1796690000
+-host2

@@ -1,0 +1,9 @@
+project: savantenvs/nagioscore
+target: fuzz_kvvec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kvvec/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kvvec
+    libfuzzer: true
+    timeout: 10

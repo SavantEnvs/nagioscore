@@ -1,0 +1,8 @@
+project: savantenvs/nagioscore
+target: fuzz_nagioslog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_nagioslog/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_nagioslog @@
+    timeout: 10

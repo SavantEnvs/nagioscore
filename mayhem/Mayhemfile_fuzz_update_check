@@ -1,0 +1,9 @@
+project: savantenvs/nagioscore
+target: fuzz_update_check
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_update_check/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_update_check
+    libfuzzer: true
+    timeout: 10

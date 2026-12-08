@@ -1,0 +1,1 @@
+http://example/cgi-bin/extinfo.cgi?host=$HOSTNAME$&service=$SERVICEDESC$&t=$TIMET$&$HOSTGROUPNAMES$&$CONTACTEMAIL$&$TOTALHOSTSDOWN$&$HOSTGROUPMEMBERS:hostgroup1$

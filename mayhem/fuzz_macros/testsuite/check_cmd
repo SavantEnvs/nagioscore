@@ -1,0 +1,1 @@
+/usr/lib/nagios/plugins/check_ping -H $HOSTADDRESS$ -w $ARG1$ -c $ARG2$ -t $USER1$ "$SERVICEDESC$" $HOSTSTATE$

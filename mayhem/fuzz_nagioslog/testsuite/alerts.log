@@ -1,0 +1,14 @@
+[1242300000] LOG ROTATION: DAILY
+[1242300000] LOG VERSION: 2.0
+[1242300001] CURRENT HOST STATE: host1;UP;HARD;1;PING OK
+[1242300002] CURRENT SERVICE STATE: host1;Dummy service;OK;HARD;1;OK
+[1242300100] HOST ALERT: host1;DOWN;SOFT;1;CRITICAL - Host Unreachable
+[1242300200] HOST ALERT: host1;DOWN;HARD;3;CRITICAL - Host Unreachable
+[1242300300] SERVICE ALERT: host1;Dummy service;CRITICAL;HARD;3;Connection refused
+[1242300301] HOST NOTIFICATION: nagiosadmin;host1;DOWN;notify-host-by-email;CRITICAL - Host Unreachable
+[1242300302] SERVICE NOTIFICATION: nagiosadmin;host1;Dummy service;CRITICAL;notify-service-by-email;Connection refused
+[1242300400] HOST DOWNTIME ALERT: host1;STARTED; Host has entered a period of scheduled downtime
+[1242300500] HOST FLAPPING ALERT: host1;STARTED; Host appears to have started flapping (23.4% change > 20.0% threshold)
+[1242300600] SERVICE ALERT: host1;Dummy service;OK;HARD;1;OK
+[1242300700] Caught SIGTERM, shutting down...
+[1242300800] Nagios 4.5.0 starting... (PID=1234)
